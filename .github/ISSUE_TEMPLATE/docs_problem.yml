@@ -1,0 +1,27 @@
+name: Documentation problem
+description: Something in these docs is wrong, missing or unclear
+labels: [docs]
+body:
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you file
+      options:
+        - label: I have NOT pasted plugin files (playbooks, reference files, Python or C++ source) or any secret.
+          required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or file
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording

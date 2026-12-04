@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in ue-cortex 2.x does not behave as the docs say
+labels: [bug, triage]
+body:
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you file
+      options:
+        - label: I am on Unreal Engine 5.8 with a C++ project.
+          required: true
+        - label: I ran Window > ue-cortex > Run Checks and include the result below.
+          required: true
+        - label: I have NOT pasted plugin files (playbooks, reference files, Python or C++ source) or any secret.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: ue-cortex version (from the panel or the Fab library)
+      placeholder: "2.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options: [Windows, macOS, Linux]
+    validations:
+      required: true
+  - type: dropdown
+    id: assistant
+    attributes:
+      label: Assistant
+      options: [Claude Code, Cursor, Codex, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Doctor result (Saved/UECortex/doctor.json)
+      render: json
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which cortex_* tool, with which inputs
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Output Log lines (trim to the relevant part)
+      render: text

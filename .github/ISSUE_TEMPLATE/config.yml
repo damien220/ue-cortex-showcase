@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Purchase, licence or refund
+    url: https://www.fab.com/listings/6e7d6d24-74a4-4945-a2f9-807ca49cfcef
+    about: Handled through Fab.
+  - name: Question or how-to
+    url: https://github.com/damien220/ue-cortex-showcase/discussions/categories/q-a
+    about: Ask in Discussions.
+  - name: Security problem
+    url: https://github.com/damien220/ue-cortex-showcase/security/advisories/new
+    about: Report privately, not as an issue.

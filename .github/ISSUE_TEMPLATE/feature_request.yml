@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest something for ue-cortex 2.x
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Requests are considered, not promised. Ideas for new reference rules may be written into the paid plugin.
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you file
+      options:
+        - label: I have NOT pasted plugin files (playbooks, reference files, Python or C++ source) or any secret.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem you hit
+    validations:
+      required: true
+  - type: textarea
+    id: wish
+    attributes:
+      label: What you would like
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Which agent or check it touches
