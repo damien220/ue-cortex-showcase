@@ -2,9 +2,11 @@
 
 **Your assistant says done. ue-cortex checks.**
 
-An Unreal Engine 5.8 editor plugin for Claude Code, Cursor and Codex. Your assistant does the work; ue-cortex gives it 11 specialist playbooks, validates the design document, keeps a resumable task list, and checks the editor: compile, Play-In-Editor, the log and an asset diff. Each step is `reported` (the assistant said so) or `verified` (the plugin checked).
+An Unreal Engine 5.8 editor plugin for Claude Code, Cursor and Codex. Your assistant does the work; ue-cortex gives it 11 specialist playbooks and 92 reference files, validates the design document, keeps a resumable task list, and checks the editor: compile, Play-In-Editor, the log and an asset diff. Each step is `reported` (the assistant said so) or `verified` (the plugin checked).
 
 **[Get ue-cortex on Fab](https://www.fab.com/listings/6e7d6d24-74a4-4945-a2f9-807ca49cfcef)** · [Watch the 3:30 demo](https://www.youtube.com/watch?v=YodthmyLFhQ)
+
+**Latest: 2.1.0** adds 3 reference files and revises 19 more (89 to 92). See the [changelog](CHANGELOG.md).
 
 > This repository holds docs, examples and support. The plugin itself is sold on Fab and is not in this repository.
 
@@ -23,7 +25,7 @@ An Unreal Engine 5.8 editor plugin for Claude Code, Cursor and Codex. Your assis
 - The assistant cannot play the game, and cannot create a brand-new level.
 - Compile checks are Windows-only (Live Coding).
 - It needs a C++ project and UE 5.8.
-- No measurement yet shows that it saves time or errors. A benchmark is planned; results will be published here with the method and raw data.
+- It makes no claim about speed, token use or code quality.
 
 ## Requirements
 
@@ -71,7 +73,6 @@ Verification tools are refused until the plan is approved.
 - [The 16 tools](docs/tools.md)
 - [Reported vs verified](docs/verification.md)
 - [What it does not do](docs/limits.md)
-- [Benchmark status](benchmark/)
 
 ## Free: UE5 C++ pitfalls
 

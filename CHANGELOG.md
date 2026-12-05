@@ -34,7 +34,6 @@ First V2 release. Validated on UE 5.8: the plugin builds, loads and works with E
 - Verification: Live Coding compile (Windows), Play-In-Editor smoke test, log errors routed to the responsible agent, and an asset diff, all as non-blocking background jobs.
 - Safety: tool policy, approval before verification, readiness checks, untrusted-output sanitising and size caps.
 - The doctor and the panel (Window > ue-cortex) with a fix line for each problem, and an MCP config generator.
-- Benchmark tooling.
 
 ### Design
 

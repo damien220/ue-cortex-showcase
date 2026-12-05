@@ -9,4 +9,4 @@
 - **It makes no model calls.** Your assistant brings its own login and is billed by its own provider.
 - **It is single-user and single-editor.** No real-time collaboration.
 - **It requires UE 5.8** and a C++ project.
-- **No speed or quality gain has been measured yet.** See [benchmark/](../benchmark/).
+- **It makes no claim about speed, token use or code quality.**

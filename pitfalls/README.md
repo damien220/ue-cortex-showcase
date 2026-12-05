@@ -89,3 +89,7 @@ Keep removal larger than generation, or tiles will be created and destroyed repe
 ---
 
 Licence: MIT, see `LICENSE`.
+
+---
+
+> **Honest scope.** ue-cortex covers roughly 50-65% of the engineering scaffolding of a new project. Art, level design, tuning and polish are human work, and the assistant cannot play the game. UE 5.8 only.

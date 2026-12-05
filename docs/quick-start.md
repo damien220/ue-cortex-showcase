@@ -50,3 +50,7 @@ With Tool Search on (the default), your assistant sees only `list_toolsets`, `de
 | `verification: unsupported` | Live Coding off, not Windows, or toolset not enabled | Enable them, or build in your IDE |
 | New class added, compile check does nothing | Live Coding cannot add reflected types | Close the editor, rebuild, reopen, continue |
 | Cortex tools missing after an update | Registration is read at startup | Restart the editor, reconnect the assistant |
+
+---
+
+> **Honest scope.** ue-cortex covers roughly 50-65% of the engineering scaffolding of a new project. Art, level design, tuning and polish are human work, and the assistant cannot play the game. UE 5.8 only.

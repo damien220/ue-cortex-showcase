@@ -35,3 +35,7 @@ All tools are registered into Epic's Unreal MCP server. Every result carries a `
 ## Safety
 
 No write tool, a tool policy check on every call, readiness checks (C++ module, version-control rollback point, clean tree), and log or tool output treated as untrusted data.
+
+---
+
+> **Honest scope.** ue-cortex covers roughly 50-65% of the engineering scaffolding of a new project. Art, level design, tuning and polish are human work, and the assistant cannot play the game. UE 5.8 only.
